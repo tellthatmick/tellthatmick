@@ -87,6 +87,7 @@ $${\color{#089ad3} CHEZDAN \space MAKE \space GITHUB \space NOW \space OR \space
 [𝘴𝘢𝘸𝘦𝘯](https://github.com/soliivance)
 [𝘧𝘳𝘢𝘯𝘬](https://github.com/sczkat)
 [𝘷𝘢𝘭𝘦𝘳𝘺](https://github.com/VALRYY)
+[𝘻𝘢𝘯](https://github.com/sakizuke)
 
 
 
