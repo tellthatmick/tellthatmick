@@ -34,7 +34,7 @@ $${\color{#004A5E} --> click \space}$$ [here](https://arab.org/click-to-help/pal
   [@Ponytowns-rewards](https://github.com/Ponytowns-rewards)
   [@pony-town-nominations](https://github.com/pony-town-nominations)
   [@marvelous-pt](https://github.com/marvelous-pt)
-  @[juminotown](https://github.com/juminotown)
+  [@juminotown](https://github.com/juminotown)
 
   $${\color{#004A5E} nominated \space under \space tellthatmick, \space gracerockysavepax, and \space neroberry}$$
   
