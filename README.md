@@ -42,8 +42,10 @@ $${\color{#004A5E} --> click \space}$$ [here](https://arab.org/click-to-help/pal
 </div>
 
 <div align="center">
- 
- [@juminotown's](https://github.com/juminotown) masky w/ [@enkandikka](https://github.com/enkandikka)
+ <img width="130" height="147" alt="b458192fda9751273ef8d19a762591f5-ezgif com-resize" src="https://github.com/user-attachments/assets/1f82c176-4afb-4542-ad07-e1bf6c3c5f4b" />
+
+
+ [@juminotown's](https://github.com/juminotown) marble hornets w/ [@enkandikka](https://github.com/enkandikka)
 </div>
 
   
