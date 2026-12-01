@@ -1,11 +1,9 @@
 <img width="1280" height="69" alt="Untitled17_20261025090822" src="https://github.com/user-attachments/assets/b6a5c558-9f2f-4348-acd1-64c372794956" />
-
+<div align="center">
 
 $${\color{#85819C} wip }$$
 
 
-
-<div align="center">
 
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=tellthatmick&label=bulls%20in%20the%20bronx&labelColor=%23193a43&countColor=%23176e84&style=flat)
 
@@ -13,12 +11,14 @@ $${\color{#85819C} wip }$$
 </div>
 
 <div align="center">
- 
+
 [![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31snv2vi4xzjf4325gkgmh2lwlja&cover_image=true&theme=natemoo-re&show_offline=false&background_color=0e6c8b&interchange=true&profanity=false&hide_remaster=false&bar_color=05706e&bar_color_cover=false)](https://github.com/kittinan/spotify-github-profile)
 </div>
 
+<div align="center">
+ 
 $${\color{#004A5E} dni \space 20+ \space / \space -14 \space ok }$$
-
+</div>
 <div align="center">
 
 [color my tree!!](https://colormytree.me/2026/01M8PSPWHAA81XCBCZYYSBPDPH)
@@ -41,7 +41,9 @@ $${\color{#004A5E} --> click \space}$$ [here](https://arab.org/click-to-help/pal
 </details>
 </div>
 
-
+<div align="center">
+ [@juminotown's](https://github.com/juminotown) masky w/ [@enkandikka](https://github.com/enkandikka)
+</div>
 
   
  <table>
