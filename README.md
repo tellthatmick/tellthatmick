@@ -7,7 +7,7 @@ $${\color{#85819C} wip }$$
 
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=tellthatmick&label=bulls%20in%20the%20bronx&labelColor=%23193a43&countColor=%23176e84&style=flat)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Griffy&size=32&duration=3000&pause=10&color=004A5E&width=435&lines=But+I+will+soon+forget;+The+color+of+your+eyes+;And+you'll+forget+mine;So+keep+in+happiness;And+torture+me;+While+I+tell+you+"Let's+go+in+style";A+million+hooks+around;A+million+ways+to+die)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Emily's+Candy&duration=3000&pause=10&color=004A5E&width=435&lines=Oh%2C+I+could+throw+you+in+the+lake;Or+feed+you+poisoned+birthday+cake;I+won't+deny+I'm+gonna+miss+you+when;+You're+gone;Oh%2C+I+could+bury+you+alive;But+you+might+crawl+out+with+a+knife;And+kill+me+when+I'm+sleeping%2C;+That's+why)](https://git.io/typing-svg)
 </div>
 
 <div align="center">
