@@ -1,7 +1,9 @@
 <img width="1280" height="69" alt="Untitled17_20261025090822" src="https://github.com/user-attachments/assets/b6a5c558-9f2f-4348-acd1-64c372794956" />
 <div align="center">
 
-$${\color{#85819C} wip }$$
+
+
+$${\color{#85819C} **please \space stop \space forking \space my \space repository \space ok \space it \space actually \space took \space me \space a \space lot \space of \space time \space to \space make \space this** }$$
 
 
 
