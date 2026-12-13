@@ -59,7 +59,7 @@ $${\color{#004A5E} --> click \space}$$ [here](https://arab.org/click-to-help/pal
       <img width="300" height="300" alt="wowtimmy" src="https://github.com/user-attachments/assets/9eecb8c2-79e9-44ae-abb6-058f9ead471f" />
      </div>
  <div align="right">
-     $${\color{#004A5E} racoons... --> }$$
+     $${\color{#004A5E} hi \space guys... --> }$$
  </div>
     </td>
      <pre style="white-space: pre-wrap; word-wrap: break-word;">
