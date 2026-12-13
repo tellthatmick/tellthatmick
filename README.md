@@ -42,7 +42,8 @@ $${\color{#004A5E} --> click \space}$$ [here](https://arab.org/click-to-help/pal
 </div>
 
 <div align="center">
- <img width="130" height="147" alt="b458192fda9751273ef8d19a762591f5-ezgif com-resize" src="https://github.com/user-attachments/assets/1f82c176-4afb-4542-ad07-e1bf6c3c5f4b" />
+<img width="173" height="130" alt="imageedit_2_5181071518 (1)" src="https://github.com/user-attachments/assets/7ed6a264-98be-4b93-a265-cbb8b9e22447" />
+
 
 
  [@juminotown's](https://github.com/juminotown) $${\color{#004A5E} marble \space hornets \space w/ }$$ [@enkandikka](https://github.com/enkandikka)
