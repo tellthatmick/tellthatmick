@@ -9,7 +9,7 @@ $${\color{#85819C} wip }$$
 
 ![Visitors](https://api.visitorbadge.io/api/visitors?path=tellthatmick&label=bulls%20in%20the%20bronx&labelColor=%23193a43&countColor=%23176e84&style=flat)
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Emily's+Candy&duration=3000&pause=10&color=004A5E&center=true&width=435&lines=Oh%2C+everything+will+be+alright)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Emily's+Candy&duration=3000&pause=10&color=004A5E&center=true&width=435&lines=everything+will+be+alright)](https://git.io/typing-svg)
 </div>
 
 <div align="center">
