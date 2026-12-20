@@ -115,10 +115,8 @@ $${\color{#004A5E} pls \space lmk \space if \space i \space forgot \space to \sp
      
 <div align="center">    
 <details>
-  <summary> $${\color{#004A5E} my \space most \space used \space ponies \space as \space of \space now!! \space (I \space will \space update \space this \space when \space needed) }$$</summary>
+  <summary> $${\color{#004A5E} ⦻ }$$</summary>
  
-<img width="172" height="228" alt="pony-town-writing &#39; no resps-trot-blinking-padded-4x" src="https://github.com/user-attachments/assets/f356b5b7-0f3d-4ff4-8060-b26f96d2e772" /><img width="184" height="232" alt="pony-town-frank iero-trot-blinking-padded-4x" src="https://github.com/user-attachments/assets/c3421932-9321-4854-8f5d-56e75c89ee07" />
-
 
 
 
