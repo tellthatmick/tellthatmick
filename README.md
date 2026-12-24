@@ -23,7 +23,7 @@ $${\color{#85819C} wip }$$
 </div>
 <div align="center">
 
-$${\color{#004A5E} thank \space you \space for \space everything }$$
+$${\color{#004A5E} thank \space you \space for \space everything!! }$$
 
 
 $${\color{#004A5E} --> click \space}$$ [here](https://arab.org/click-to-help/palestine/) $${\color{#004A5E} 4 \space palestine}$$
