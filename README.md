@@ -19,11 +19,11 @@ $${\color{#85819C} wip }$$
 
 <div align="center">
  
-$${\color{#004A5E} dni \space 20+ \space / \space -14 \space ok }$$
+
 </div>
 <div align="center">
 
-[color my tree!!](https://colormytree.me/2026/01M8PSPWHAA81XCBCZYYSBPDPH)
+$${\color{#004A5E} thank \space you \space for \space everything }$$
 
 
 $${\color{#004A5E} --> click \space}$$ [here](https://arab.org/click-to-help/palestine/) $${\color{#004A5E} 4 \space palestine}$$
